@@ -1,0 +1,6 @@
+robot_tracker_node:
+  ros__parameters:
+    
+    filter_alpha: 0.3          # 滤波系数（指数滤波参数）
+    static_threshold: 0.5
+    static_duration: 1.0

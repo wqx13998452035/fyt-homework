@@ -1,0 +1,6 @@
+# 请求：设置击打模式
+string mode  
+---
+# 响应
+bool success
+string message 

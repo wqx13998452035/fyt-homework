@@ -1,0 +1,5 @@
+sensors_node:  # 节点名称（需与实际节点名一致）
+  ros__parameters:
+    frequency: 10.0          # 传感器发布频率（Hz）
+    data_file_path: "/mnt/d/fyt考核/data2.txt"  # 模拟数据路径
+    observation_frame: "base_link"  # 传感器坐标系

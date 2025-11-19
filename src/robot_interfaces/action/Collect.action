@@ -1,0 +1,13 @@
+# 目标（Goal）部分
+float64 micro_robot_speed
+float64 target_x
+float64 target_y
+---
+# 结果（Result）部分
+bool success
+string message
+
+---
+# 反馈（Feedback）部分
+float32 progress
+float64 distance

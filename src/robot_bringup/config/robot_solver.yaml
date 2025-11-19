@@ -1,0 +1,5 @@
+robot_tracker_node:
+  ros__parameters:
+  bullet_speed: 10
+  hit_mode:"passive"
+

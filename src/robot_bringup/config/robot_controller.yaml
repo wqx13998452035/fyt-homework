@@ -1,0 +1,3 @@
+robot_controller_node:
+  ros__parameters:
+    micro_robot_speed: 0.8     # 机器人移动速度（m/s）
